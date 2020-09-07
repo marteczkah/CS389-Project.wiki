@@ -3,6 +3,10 @@ Welcome to the CS389-Project wiki!
 # (app name) 
 
 # Team
+* ## Marta Hasny 
+* ## Joshua Lozano 
+* ## Kayla Leonard 
+* ## Scott Hargrove
 
 # Description 
 
