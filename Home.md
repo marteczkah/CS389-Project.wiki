@@ -10,7 +10,7 @@ Welcome to the CS389-Project wiki!
 
 # Description 
 
-Pace Marketplace is an application designed to connect university students who are looking to buy or sell their items locally on campus. The app allows the students to make profiles, list their items, browse items other users have listed, and message potential buyers/sellers.
+Pace Marketplace is an application designed to connect Pace University students who are looking to buy or sell their items locally on campus. The app allows the students to make profiles, list their items, browse items other users have listed, and email potential buyers/sellers.
 
 # Idea Proposal 
 
