@@ -1,6 +1,6 @@
 Welcome to the CS389-Project wiki!
 
-# (app name) 
+# Pace MarketPlace
 
 # Team
 * ## Marta Hasny 
